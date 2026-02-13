@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Fathima Parveen</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="style.css">
+<script src="main.js"></script>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar sticky-top navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">My Portfolio</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-12 col-lg-5 d-flex justify-content-center">
+        <img src="https://www.bing.com/th/id/OIP.eXWcaYbEtO2uuexHM8sAwwHaHa?w=193&h=211&c=8&rs=1&qlt=90&o=6&cb=ucfimg1&dpr=1.3&pid=3.1&rm=2&ucfimg=1" class="profile-img">
+      </div>
+      <div class="col-12 col-lg-7">
+        <h1 class="display-5">Hi, I’m <span class="fw-bold">FATHIMA PARVEEN</span></h1>
+        <p class="lead text-muted">I build beautiful, responsive websites and web apps. I specialize in Bootstrap, React, and accessible UI design.</p>
+        <a id="button" href="#contact" class="btn btn-lg">Hire me</a>
+        <p class="mt-3 text-muted small">Available for freelance & remote work</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about-section fade-section">
+
+    <div class="container h-100 d-flex align-items-center">
+        <div class="row align-items-center w-100">
+
+            <!-- Text -->
+            <div class="col-md-6 fade-item">
+                <h2 class="about-title">About Me</h2>
+                <p class="about-text">
+                    I am a passionate frontend developer who loves creating clean,
+                    visually appealing, and user-friendly interfaces.  
+                    My goal is to transform ideas into interactive digital experiences
+                    using elegant design, smooth animations, and responsive layouts.
+                </p>
+
+                <p class="about-text">
+                    I focus on simplicity, performance, and modern UI techniques —
+                    ensuring every project is fast, accessible, and aesthetically strong.
+                </p>
+
+                <a href="#contact" class="about-btn">Let’s Connect</a>
+            </div>
+
+            <!-- Floating Picture Box -->
+            <div class="col-md-6 d-flex justify-content-center fade-item">
+                <div class="about-box">
+                    <div class="glow-circle"></div>
+                    <img src="https://i.ibb.co/8M9b6NM/profile.png" alt="avatar" class="floating-pic">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="py-5 fade-in">
+  <h2 class="section-title">Skills</h2>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4 d-flex">
+        <div class="skills-card equal-card w-100">
+          <h5 class="fw-bold">HTML & CSS</h5>
+          <p class="text-muted">Expert at crafting responsive layouts and clean semantic markup.</p>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex">
+        <div class="skills-card equal-card w-100">
+          <h5 class="fw-bold">JavaScript</h5>
+          <p class="text-muted">Strong knowledge in DOM manipulation and dynamic UI interactions.</p>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex">
+        <div class="skills-card equal-card w-100">
+          <h5 class="fw-bold">React</h5>
+          <p class="text-muted">Capable of building reusable components and SPAs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-5 bg-light">
+  <h2 class="section-title">Projects</h2>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4 d-flex">
+        <div class="project-card equal-card w-100">
+          <h5 class="fw-bold">Portfolio Website</h5>
+          <p>A responsive personal portfolio built using Bootstrap.</p>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex">
+        <div class="project-card equal-card w-100">
+          <h5 class="fw-bold">Weather App</h5>
+          <p>A live API‑powered weather dashboard created with JavaScript.</p>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex">
+        <div class="project-card equal-card w-100">
+          <h5 class="fw-bold">Todo App</h5>
+          <p>A clean and interactive task manager using React.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5 fade-in">
+  <h2 class="section-title">Contact Me</h2>
+  <div class="container">
+    <div class="contact-box">
+      <form>
+        <div class="mb-3"><label class="form-label">Your Name</label><input type="text" class="form-control" placeholder="Enter your name"></div>
+        <div class="mb-3"><label class="form-label">Email</label><input type="email" class="form-control" placeholder="Enter your email"></div>
+        <div class="mb-3"><label class="form-label">Message</label><textarea class="form-control" rows="4" placeholder="Your message..."></textarea></div>
+        <button id="button" class="btn w-100">Send Message</button>
+      </form>
+    </div>
+    <div class="text-center mt-4">
+      <a href="mailto:fathimaparveen20072007@gmail.com" class="btn btn-lg" target="_blank" style="background:linear-gradient(90deg,#6A0DAD,#0059FF); color:white;">Mail Me</a>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center text-white py-4" style="background:linear-gradient(90deg,#6A0DAD,#0059FF);">
+  <h5 class="fw-bold mb-2">Contact Details</h5>
+  <p class="mb-1">📧 Email: fathimaparveen20072007@gmail.com</p>
+  <p class="mb-1">📞 Phone: +91 9715304080</p>
+  <p class="mb-3">📍 Location: Thanjavur</p>
+  <p class="mt-3 mb-0">© 2025 Fathima Parveen — All Rights Reserved</p>
+</footer>
+
+
+</body>
+</html>
